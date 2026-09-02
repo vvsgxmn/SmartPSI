@@ -46,6 +46,8 @@ SmartPSI 是一款面向中小型商贸企业的智能进销存管理平台，�
 <!-- screenshots-start -->
 ## 系统截图
 
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png" alt="UML图列表" width="600" />
+
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E4%B8%9A%E5%8A%A1%E5%91%98%E4%BB%AA%E8%A1%A8%E7%9B%98.png" alt="业务员仪表盘" width="600" />
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E5%95%86%E5%93%81%E7%AE%A1%E7%90%86.png" alt="商品管理" width="600" />
@@ -57,6 +59,10 @@ SmartPSI 是一款面向中小型商贸企业的智能进销存管理平台，�
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2.png" alt="登录页面" width="600" />
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E7%AE%A1%E7%90%86%E5%91%98%E4%BB%AA%E8%A1%A8%E7%9B%98.png" alt="管理员仪表盘" width="600" />
+
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E8%AE%BA%E6%96%87%E5%9B%BE1.png" alt="论文图1" width="600" />
+
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E8%AE%BA%E6%96%87%E5%9B%BE2.png" alt="论文图2" width="600" />
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/smartpsi/%E9%87%87%E8%B4%AD%E7%AE%A1%E7%90%86.png" alt="采购管理" width="600" />
 
